@@ -86,7 +86,7 @@ export const useLandingPhone = (landingNumber) => {
           useIndividualSettings: data.use_individual_settings || false
         });
       } else {
-        console.log(`No se encontró número para landing ${landingNumber}, usando por defecto`);
+        console.log(`No se encontró número para landing ${finalLandingNumber}, usando por defecto`);
         setPhoneData(DEFAULT_PHONE);
       }
     } catch (err) {

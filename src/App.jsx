@@ -49,7 +49,7 @@ const checkPixelStatus = () => {
 };
 
 function App() {
-  const { phoneData, loading } = useLandingPhone(2);
+  const { phoneData, loading } = useLandingPhone(6);
   const [showPopup, setShowPopup] = useState(false);
 
   // Efectos al cargar el componente
